@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ViralVideos Live Quiz</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;max-width:720px;margin:0 auto;padding:0 20px 40px;color:#1a1a1a;line-height:1.6}
+h2{margin-top:2em;border-bottom:1px solid #eee;padding-bottom:0.3em}
+.page-header{display:flex;align-items:center;gap:14px;padding:28px 0 24px;border-bottom:1px solid #eee;margin-bottom:32px}
+.app-icon{width:44px;height:44px;border-radius:8px;background:#6b2fa3;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:900}
+.app-name{font-size:1.2em;font-weight:700}
+</style>
+</head>
+<body>
+<div class="page-header">
+  <div class="app-icon">VL</div>
+  <span class="app-name">ViralVideos Live Quiz</span>
+</div>
+<h1>ViralVideos Live Quiz</h1>
+<p>ViralVideos Live Quiz is an <strong>internal tool</strong> run by Luis Torrico to host daily live quiz shows on his
+own YouTube channels (a quiz about Peru, a history quiz on <em>Luiz TimeFacts</em> and an astrology show). It is not
+offered to third parties: there is no sign-up, and no other channel or user can connect to it.</p>
+
+<h2>How the show works</h2>
+<ol>
+  <li>The tool schedules the day's live broadcast on our own channel, with its title, description and thumbnail.</li>
+  <li>During the broadcast, a question with four options appears on screen.</li>
+  <li>Viewers answer by typing a letter (A, B, C or D) and, if they want, their country or region in the live chat.</li>
+  <li>The tool reads the public live chat messages of <strong>our own broadcast</strong>, counts the answers and shows
+      the score and the leaderboard on screen.</li>
+  <li>An AI voice host (clearly presented as AI) reads some viewer comments aloud and replies to them.</li>
+</ol>
+
+<h2>YouTube API Services used</h2>
+<ul>
+  <li><code>liveBroadcasts</code> and <code>liveStreams</code>: schedule, bind, start and end our own broadcasts.</li>
+  <li><code>thumbnails.set</code>: the thumbnail of our own scheduled broadcasts.</li>
+  <li><code>liveChatMessages.list</code> / <code>streamList</code>: read the live chat of our own broadcasts.</li>
+</ul>
+<p>The tool only acts on channels owned by Luis Torrico, authorized through Google OAuth.</p>
+
+<p>By watching or taking part in the show you are bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+See our <a href="privacy.html">Privacy Policy</a>.</p>
+</body>
+</html>
